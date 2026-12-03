@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Legal Aid Multi-Agent System
 
 ## Overview
@@ -21,3 +22,6 @@ An Agentic AI-powered Legal Aid Multi-Agent System built using **IBM Langflow / 
 - `project-presentation.pptx` – Project architecture and solution presentation
 
 > **Disclaimer:** This system provides AI-assisted legal information and document analysis for educational and informational purposes only. It is not a substitute for professional legal advice from a licensed attorney.
+=======
+# legal-aid-system
+>>>>>>> 5ac7c7e492ac4cef21e31a6665b0ba2faaa33e98
